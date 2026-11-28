@@ -1,0 +1,51 @@
+# Día 28 — Senses: Feeling: La altura decide lo que siente el cuerpo — 4 · LAYOUT EN INGLÉS
+# Correr después del 3: añade el layout "Day 28", igual al español con los textos en inglés. Ids: fondo 1, mapa 2.
+# Para volver al español: correr solo las 8 líneas layer.visibility del inicio del 3 (el 3 entero falla: "Dia 28" ya existe).
+map.activate {"name": "Pisos térmicos"}
+# Etiquetas del mapa en inglés (las españolas, apagadas). Exportar este layout justo después de correr este script
+layer.visibility {"layer": "Labels right", "visible": true}
+layer.visibility {"layer": "Labels left", "visible": true}
+layer.visibility {"layer": "Labels above", "visible": true}
+layer.visibility {"layer": "Labels below", "visible": true}
+layer.visibility {"layer": "Etiquetas a la derecha", "visible": false}
+layer.visibility {"layer": "Etiquetas a la izquierda", "visible": false}
+layer.visibility {"layer": "Etiquetas arriba", "visible": false}
+layer.visibility {"layer": "Etiquetas abajo", "visible": false}
+layout.new {"name": "Day 28", "page": "legal", "orientation": "landscape", "template": "blank"}
+layout.addElement {"layout": "Day 28", "kind": "rectangle", "fill": "#0B0F1AFF", "outline": "#0B0F1A00", "width": 0, "x": 0, "y": 0, "w": 355.6, "h": 215.9}
+layout.addFrame {"layout": "Day 28", "map": "Pisos térmicos", "x": 0, "y": 0, "w": 355.6, "h": 215.9}
+layout.update {"layout": "Day 28", "element": 2, "center": [-76.7, 5.0], "scale": 5000000, "pitch": 40, "bearing": 0}
+
+layout.addElement {"layout": "Day 28", "kind": "rectangle", "fill": "#0B0F1AD8", "outline": "#0B0F1A00", "width": 0, "radius": 2, "x": 8, "y": 8, "w": 112, "h": 170}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "#30DAYMAPCHALLENGE · DAY 28 · SENSES: FEELING", "size": 6.5, "letterSpacing": 2, "color": "#F7C44C", "x": 12, "y": 11, "w": 104, "h": 3.5}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Altitude decides what\nthe body feels", "size": 19, "bold": true, "color": "#FFFFFF", "x": 12, "y": 15.5, "w": 104, "h": 17}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Colombia is split into thermal floors: the higher, the colder. At 2 p.m.\nin March 2025, the thermometer read 7.9 °C in the Chingaza páramo\nand about 17 °C in Bogotá. Down low, humidity rules: Valledupar\nread warmer than Montería, but in Montería, at 76 % humidity,\nthe body felt 46.5 °C.", "size": 8, "color": "#DDE3EC", "x": 12, "y": 34, "w": 104, "h": 19}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "38.6 °C", "size": 26, "bold": true, "color": "#E8731C", "x": 12, "y": 56, "w": 104, "h": 12}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "between what is felt in Montería and in the Chingaza\npáramo, at the same hour.", "size": 8, "color": "#DDE3EC", "x": 12, "y": 69, "w": 104, "h": 8}
+
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Thermal floors (IDEAM): altitude and mean temperature", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 12, "y": 93, "w": 104, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "rectangle", "fill": "#EEF2FAFF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 99.0, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Nival (snow)", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 99.2, "w": 34, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "over 4,500 m · under 1.5 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 99.2, "w": 60, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "rectangle", "fill": "#352F7FFF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 105.4, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Extremely cold", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 105.60000000000001, "w": 34, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "3,500 to 4,500 m · 1.5 to 6 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 105.60000000000001, "w": 60, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "rectangle", "fill": "#3567B4FF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 111.8, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Very cold", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 112.0, "w": 34, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "2,800 to 3,500 m · 6 to 12 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 112.0, "w": 60, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "rectangle", "fill": "#8CCAC6FF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 118.2, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Cold", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 118.4, "w": 34, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "1,800 to 2,800 m · 12 to 18 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 118.4, "w": 60, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "rectangle", "fill": "#E3AF6AFF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 124.6, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Temperate", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 124.8, "w": 34, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "800 to 1,800 m · 18 to 24 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 124.8, "w": 60, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "rectangle", "fill": "#A85A47FF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 131.0, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Warm", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 131.2, "w": 34, "h": 4}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "0 to 800 m · over 24 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 131.2, "w": 60, "h": 4}
+
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "What is felt is NOAA's heat index, worked out in RustGIS from the\ntemperature and humidity of IDEAM stations (mean of the March\nafternoons); below 26.7 °C it does not apply and the temperature\nstays. Relief exaggerated 6 times.", "size": 7, "color": "#C9D2DE", "x": 12, "y": 139, "w": 104, "h": 13}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "Data: IDEAM, air temperature and humidity at 2 m (datos.gov.co, 2026-11-28);\nhumidity is labelled «soil», but its daily cycle is the air's. Floors:\nIDEAM, Technical note 2025-003. Altitude and relief: Terrarium (AWS Open\nData). Boundaries: DANE, MGN 2025.", "size": 6.5, "color": "#8C97A6", "x": 12, "y": 157, "w": 104, "h": 13}
+
+layout.addElement {"layout": "Day 28", "kind": "northArrow", "fill": "#FFFFFFFF", "x": 336, "y": 184, "w": 9, "h": 13}
+layout.addElement {"layout": "Day 28", "kind": "text", "text": "© José Gregorio Rincón · CC BY-SA 4.0 · #30DayMapChallenge 2026 · Day 28: Senses: Feeling · Made with RustGIS · rustgis.app", "size": 7, "color": "#C9D2DE", "x": 8, "y": 206, "w": 220, "h": 4}
+# Entrega: exportar "Day 28" como day-28-en y guardar el proyecto desde la interfaz

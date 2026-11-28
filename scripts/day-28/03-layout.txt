@@ -1,0 +1,59 @@
+# Día 28 — Senses: Feeling: La altura decide lo que siente el cuerpo — 3 · LAYOUT
+# Legal horizontal (355,6 × 215,9 mm). Ids: fondo 1, mapa 2; después panel, textos, leyenda y norte.
+# Correr cuando el mapa se vea completo, con el relieve. Los textos no se ajustan a su caja: cada \n es una línea.
+map.activate {"name": "Pisos térmicos"}
+# Etiquetas del mapa en español (las inglesas, apagadas). El mapa es uno solo para los dos layouts: exportar
+# este layout justo después de correr este script. Para volver al español después del 4, correr solo estas 8 líneas
+layer.visibility {"layer": "Etiquetas a la derecha", "visible": true}
+layer.visibility {"layer": "Etiquetas a la izquierda", "visible": true}
+layer.visibility {"layer": "Etiquetas arriba", "visible": true}
+layer.visibility {"layer": "Etiquetas abajo", "visible": true}
+layer.visibility {"layer": "Labels right", "visible": false}
+layer.visibility {"layer": "Labels left", "visible": false}
+layer.visibility {"layer": "Labels above", "visible": false}
+layer.visibility {"layer": "Labels below", "visible": false}
+layout.new {"name": "Dia 28", "page": "legal", "orientation": "landscape", "template": "blank"}
+layout.addElement {"layout": "Dia 28", "kind": "rectangle", "fill": "#0B0F1AFF", "outline": "#0B0F1A00", "width": 0, "x": 0, "y": 0, "w": 355.6, "h": 215.9}
+# Mapa de borde a borde: inclinado 40°, norte arriba; de la Guajira a Nariño, Colombia a la derecha del panel
+layout.addFrame {"layout": "Dia 28", "map": "Pisos térmicos", "x": 0, "y": 0, "w": 355.6, "h": 215.9}
+layout.update {"layout": "Dia 28", "element": 2, "center": [-76.7, 5.0], "scale": 5000000, "pitch": 40, "bearing": 0}
+
+# Panel a la izquierda, sobre el Pacífico
+layout.addElement {"layout": "Dia 28", "kind": "rectangle", "fill": "#0B0F1AD8", "outline": "#0B0F1A00", "width": 0, "radius": 2, "x": 8, "y": 8, "w": 112, "h": 170}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "#30DAYMAPCHALLENGE · DÍA 28 · SENSES: FEELING", "size": 6.5, "letterSpacing": 2, "color": "#F7C44C", "x": 12, "y": 11, "w": 104, "h": 3.5}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "La altura decide lo que\nsiente el cuerpo", "size": 19, "bold": true, "color": "#FFFFFF", "x": 12, "y": 15.5, "w": 104, "h": 17}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Colombia se reparte en pisos térmicos: con la altura baja la temperatura.\nA las 2 p. m. de marzo de 2025, en el páramo de Chingaza el\ntermómetro marcó 7,9 °C y en Bogotá unos 17 °C. Abajo manda la\nhumedad: Valledupar marcó más que Montería, pero en Montería,\ncon 76 % de humedad, el cuerpo sintió 46,5 °C.", "size": 8, "color": "#DDE3EC", "x": 12, "y": 34, "w": 104, "h": 19}
+# La cifra del día: 46,5 − 7,9
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "38,6 °C", "size": 26, "bold": true, "color": "#E8731C", "x": 12, "y": 56, "w": 104, "h": 12}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "separan lo que se siente en Montería y en el páramo de\nChingaza, a la misma hora.", "size": 8, "color": "#DDE3EC", "x": 12, "y": 69, "w": 104, "h": 8}
+
+# Leyenda: pisos térmicos del IDEAM
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Pisos térmicos (IDEAM): altura y temperatura media", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 12, "y": 93, "w": 104, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "rectangle", "fill": "#EEF2FAFF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 99.0, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Nival", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 99.2, "w": 34, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "más de 4500 m · menos de 1,5 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 99.2, "w": 60, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "rectangle", "fill": "#352F7FFF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 105.4, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Extremadamente frío", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 105.60000000000001, "w": 34, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "3500 a 4500 m · 1,5 a 6 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 105.60000000000001, "w": 60, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "rectangle", "fill": "#3567B4FF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 111.8, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Muy frío", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 112.0, "w": 34, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "2800 a 3500 m · 6 a 12 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 112.0, "w": 60, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "rectangle", "fill": "#8CCAC6FF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 118.2, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Frío", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 118.4, "w": 34, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "1800 a 2800 m · 12 a 18 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 118.4, "w": 60, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "rectangle", "fill": "#E3AF6AFF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 124.6, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Templado", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 124.8, "w": 34, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "800 a 1800 m · 18 a 24 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 124.8, "w": 60, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "rectangle", "fill": "#A85A47FF", "outline": "#00000000", "width": 0, "radius": 0.8, "x": 12, "y": 131.0, "w": 7, "h": 4.6}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Cálido", "size": 7.5, "bold": true, "color": "#FFFFFF", "x": 21, "y": 131.2, "w": 34, "h": 4}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "0 a 800 m · más de 24 °C", "size": 7.5, "color": "#C9D2DE", "x": 55, "y": 131.2, "w": 60, "h": 4}
+
+# Cómo se hizo y fuentes
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Lo que se siente es el índice de calor de la NOAA, calculado en RustGIS\ncon temperatura y humedad de las estaciones del IDEAM (promedio de\nlas tardes de marzo); por debajo de 26,7 °C no aplica y queda la\ntemperatura. Relieve exagerado 6 veces.", "size": 7, "color": "#C9D2DE", "x": 12, "y": 139, "w": 104, "h": 13}
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "Datos: IDEAM, temperatura y humedad del aire a 2 m (datos.gov.co, 2026-11-28);\nla humedad viene rotulada «del suelo», pero su ciclo es el del aire. Pisos:\nIDEAM, Nota técnica 2025-003. Altura y relieve: Terrarium (AWS Open Data).\nLímites: DANE, MGN 2025.", "size": 6.5, "color": "#8C97A6", "x": 12, "y": 157, "w": 104, "h": 13}
+
+# Norte, abajo a la derecha
+layout.addElement {"layout": "Dia 28", "kind": "northArrow", "fill": "#FFFFFFFF", "x": 336, "y": 184, "w": 9, "h": 13}
+# Autoría y licencia, abajo a la izquierda: CC BY-SA 4.0, porque los datos del IDEAM en datos.gov.co lo son
+layout.addElement {"layout": "Dia 28", "kind": "text", "text": "© José Gregorio Rincón · CC BY-SA 4.0 · #30DayMapChallenge 2026 · Día 28: Senses: Feeling · Hecho con RustGIS · rustgis.app", "size": 7, "color": "#C9D2DE", "x": 8, "y": 206, "w": 220, "h": 4}
+# Entrega: exportar "Dia 28" como day-28-es y guardar el proyecto desde la interfaz

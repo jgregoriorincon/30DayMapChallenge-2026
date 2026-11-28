@@ -1,0 +1,39 @@
+# Día 28 — Senses: Feeling: La altura decide lo que siente el cuerpo — 1 · DATOS
+# Idea: Colombia se reparte en pisos térmicos según la altura, y eso es lo que siente el cuerpo: a las 2 p. m. de marzo
+# de 2025, 7,9 °C en el páramo de Chingaza y 46,5 °C sentidos en Montería. Del calor húmedo de la costa a los nevados.
+# Correr en un proyecto nuevo (web.rustgis.app). Las capas por URL se descargan al final: esperar a que aparezcan las 19.
+
+map.rename {"name": "Pisos térmicos"}
+map.basemap {"name": "blank", "color": "#0B0F1A"}
+map.graticule {"on": false}
+map.zoomToExtent {"extent": [-79.5, -4.4, -66.5, 12.7]}
+
+# Pisos térmicos de Caldas actualizados por el IDEAM (Nota técnica IDEAM-2025-003, tabla 1): cálido 0 a 800 m,
+# templado 800 a 1800, frío 1800 a 2800, muy frío 2800 a 3500, extremadamente frío 3500 a 4500, nival más de 4500.
+# Rampa a mano (formato GDAL color-relief: altura en metros y color), con cortes nítidos en cada límite
+ramp.add {"text": "0 122 59 51\n799 199 118 86\n800 217 148 79\n1799 237 203 134\n1800 185 224 201\n2799 98 178 196\n2800 62 130 196\n3499 46 88 166\n3500 39 51 122\n4499 74 63 143\n4500 220 228 242\n5800 255 255 255", "format": "gdal", "name": "Pisos térmicos IDEAM"}
+
+# Altura: 16 teselas GeoTIFF Terrarium de zoom 6 (AWS Open Data, unos 1,2 km por píxel, en metros), 3,9 MB en total
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/17/29.tif", "name": "Altura 1", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/18/29.tif", "name": "Altura 2", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/19/29.tif", "name": "Altura 3", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/20/29.tif", "name": "Altura 4", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/17/30.tif", "name": "Altura 5", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/18/30.tif", "name": "Altura 6", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/19/30.tif", "name": "Altura 7", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/20/30.tif", "name": "Altura 8", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/17/31.tif", "name": "Altura 9", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/18/31.tif", "name": "Altura 10", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/19/31.tif", "name": "Altura 11", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/20/31.tif", "name": "Altura 12", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/17/32.tif", "name": "Altura 13", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/18/32.tif", "name": "Altura 14", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/19/32.tif", "name": "Altura 15", "zoom": false}
+layer.addUrl {"url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/6/20/32.tif", "name": "Altura 16", "zoom": false}
+# Colombia: DANE, Marco Geoestadístico Nacional 2025, departamentos (simplificados por el servidor a 0,004°)
+layer.addUrl {"url": "https://portalgis.dane.gov.co/mparcgis/rest/services/MGN2025/Serv_CapasMGN_2025/FeatureServer/319/query?where=1%3D1&outFields=DPTO_CNMBRE&outSR=4326&maxAllowableOffset=0.004&f=geojson", "name": "Departamentos", "zoom": false}
+# IDEAM (datos.gov.co): temperatura (sensor 0068) y humedad (sensor 0027) del aire a 2 m, promedio de las lecturas de
+# las 19:00 UTC (2 p. m. en Colombia) de marzo de 2025, por estación. La humedad viene rotulada «humedad del suelo»,
+# pero su ciclo diario es el del aire: baja en la tarde
+layer.addUrl {"url": "https://www.datos.gov.co/resource/sbwg-7ju4.csv?%24select=codigoestacion%2Cmax%28nombreestacion%29%20as%20estacion%2Cmax%28municipio%29%20as%20municipio%2Cmax%28latitud%29%20as%20lat%2Cmax%28longitud%29%20as%20lon%2Cavg%28valorobservado%29%20as%20temp%2Ccount%28valorobservado%29%20as%20tardes_t&%24where=codigosensor%3D%270068%27%20and%20fechaobservacion%3E%3D%272025-03-01T00%3A00%3A00%27%20and%20fechaobservacion%3C%272025-04-01T00%3A00%3A00%27%20and%20date_extract_hh%28fechaobservacion%29%3D19&%24group=codigoestacion&%24limit=5000", "name": "Temperatura a las 2 p. m.", "x": "lon", "y": "lat", "zoom": false}
+layer.addUrl {"url": "https://www.datos.gov.co/resource/uext-mhny.csv?%24select=codigoestacion%2Cavg%28valorobservado%29%20as%20hr%2Ccount%28valorobservado%29%20as%20tardes_hr&%24where=codigosensor%3D%270027%27%20and%20fechaobservacion%3E%3D%272025-03-01T00%3A00%3A00%27%20and%20fechaobservacion%3C%272025-04-01T00%3A00%3A00%27%20and%20date_extract_hh%28fechaobservacion%29%3D19&%24group=codigoestacion&%24limit=5000", "name": "Humedad a las 2 p. m.", "zoom": false}

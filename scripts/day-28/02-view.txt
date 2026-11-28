@@ -1,0 +1,183 @@
+# Día 28 — Senses: Feeling: La altura decide lo que siente el cuerpo — 2 · VISTA
+# Correr cuando las 19 capas del 01 estén en el panel de capas.
+map.activate {"name": "Pisos térmicos"}
+
+# 1. El territorio por pisos térmicos: cada tesela de altura con relieve sombreado y la rampa de pisos del 01,
+# de 0 a 5800 m (así cada límite cae en su altura), sin el valor sin dato y recortada a Colombia
+raster.symbology {"layer": "Altura 1", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 1", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 1", "type": "bilinear"}
+raster.mask {"layer": "Altura 1", "values": [-32768]}
+layer.mask {"layer": "Altura 1", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 2", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 2", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 2", "type": "bilinear"}
+raster.mask {"layer": "Altura 2", "values": [-32768]}
+layer.mask {"layer": "Altura 2", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 3", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 3", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 3", "type": "bilinear"}
+raster.mask {"layer": "Altura 3", "values": [-32768]}
+layer.mask {"layer": "Altura 3", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 4", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 4", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 4", "type": "bilinear"}
+raster.mask {"layer": "Altura 4", "values": [-32768]}
+layer.mask {"layer": "Altura 4", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 5", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 5", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 5", "type": "bilinear"}
+raster.mask {"layer": "Altura 5", "values": [-32768]}
+layer.mask {"layer": "Altura 5", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 6", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 6", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 6", "type": "bilinear"}
+raster.mask {"layer": "Altura 6", "values": [-32768]}
+layer.mask {"layer": "Altura 6", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 7", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 7", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 7", "type": "bilinear"}
+raster.mask {"layer": "Altura 7", "values": [-32768]}
+layer.mask {"layer": "Altura 7", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 8", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 8", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 8", "type": "bilinear"}
+raster.mask {"layer": "Altura 8", "values": [-32768]}
+layer.mask {"layer": "Altura 8", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 9", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 9", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 9", "type": "bilinear"}
+raster.mask {"layer": "Altura 9", "values": [-32768]}
+layer.mask {"layer": "Altura 9", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 10", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 10", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 10", "type": "bilinear"}
+raster.mask {"layer": "Altura 10", "values": [-32768]}
+layer.mask {"layer": "Altura 10", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 11", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 11", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 11", "type": "bilinear"}
+raster.mask {"layer": "Altura 11", "values": [-32768]}
+layer.mask {"layer": "Altura 11", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 12", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 12", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 12", "type": "bilinear"}
+raster.mask {"layer": "Altura 12", "values": [-32768]}
+layer.mask {"layer": "Altura 12", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 13", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 13", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 13", "type": "bilinear"}
+raster.mask {"layer": "Altura 13", "values": [-32768]}
+layer.mask {"layer": "Altura 13", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 14", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 14", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 14", "type": "bilinear"}
+raster.mask {"layer": "Altura 14", "values": [-32768]}
+layer.mask {"layer": "Altura 14", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 15", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 15", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 15", "type": "bilinear"}
+raster.mask {"layer": "Altura 15", "values": [-32768]}
+layer.mask {"layer": "Altura 15", "mask": "Departamentos"}
+raster.symbology {"layer": "Altura 16", "type": "shadedRelief", "ramp": "Pisos térmicos IDEAM", "azimuth": 315, "altitude": 40, "zFactor": 3, "shadow": 0.45, "sky": 0.35, "fill": 0.2, "balanced": true}
+raster.stretch {"layer": "Altura 16", "type": "custom", "min": 0, "max": 5800}
+raster.resampling {"layer": "Altura 16", "type": "bilinear"}
+raster.mask {"layer": "Altura 16", "values": [-32768]}
+layer.mask {"layer": "Altura 16", "mask": "Departamentos"}
+layer.noFill {"layer": "Departamentos"}
+layer.outline {"layer": "Departamentos", "color": "#FFFFFF38", "width": 0.5}
+
+# 2. Lo que siente el cuerpo en quince estaciones del IDEAM, como etiquetas: temperatura y humedad por código de
+# estación; regla: al menos 20 tardes medidas de las 31 de marzo y humedades posibles (de 20 a 100 %)
+gp.run {"tool": "joinField", "params": {"target": "Temperatura a las 2 p. m.", "targetField": "codigoestacion", "joinTable": "Humedad a las 2 p. m.", "joinField": "codigoestacion", "fields": "hr,tardes_hr", "output": "Estaciones 1"}}
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones 1", "where": "tardes_t >= 20 AND tardes_hr >= 20 AND hr >= 20 AND hr <= 100", "output": "Estaciones"}}
+# Índice de calor de la NOAA (Rothfusz, en °F, pasado a °C); por debajo de 80 °F (26,7 °C) no aplica y queda la temperatura
+edit.addField {"layer": "Estaciones", "name": "siente", "type": "double"}
+edit.calculateField {"layer": "Estaciones", "field": "siente", "expression": "CASE WHEN (temp*1.8+32) < 80 THEN temp ELSE (-42.379 + 2.04901523*(temp*1.8+32) + 10.14333127*hr - 0.22475541*(temp*1.8+32)*hr - 0.00683783*(temp*1.8+32)^2 - 0.05481717*hr^2 + 0.00122874*(temp*1.8+32)^2*hr + 0.00085282*(temp*1.8+32)*hr^2 - 0.00000199*(temp*1.8+32)^2*hr^2 - 32)/1.8 END"}
+# Quince estaciones, una o dos por región (Caribe, Andes, Llanos, sur), con lo que se siente. Fuera, por lecturas dudosas
+# de humedad: Quibdó (41 %) y Armenia El Edén (28 %)
+layer.definitionQuery {"layer": "Estaciones", "where": "codigoestacion IN ('0013035501','0028025502','0015015050','0023195040','0016015501','0035215020','0035035130','2401500086','0021205791','0035035100','0021235030','0027015330','0026155110','0026055120','0047015100')"}
+layer.marker {"layer": "Estaciones", "shape": "circle", "size": 4}
+layer.symbology {"layer": "Estaciones", "type": "single"}
+layer.color {"layer": "Estaciones", "color": "#FFFFFFFF"}
+layer.outline {"layer": "Estaciones", "color": "#0B0F1A", "width": 1}
+# Etiquetas en español: una capa por lado, para que no se pisen; sus puntos no se ven
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones", "where": "codigoestacion IN ('0013035501','0028025502','0023195040','0016015501','0035215020','0035035130','2401500086','0035035100')", "output": "Etiquetas a la derecha"}}
+layer.color {"layer": "Etiquetas a la derecha", "color": "#00000000"}
+layer.outline {"layer": "Etiquetas a la derecha", "color": "#00000000", "width": 0}
+labels.by {"layer": "Etiquetas a la derecha", "text": "CASE codigoestacion WHEN '0013035501' THEN 'MONTERÍA' WHEN '0028025502' THEN 'VALLEDUPAR' WHEN '0015015050' THEN 'SANTA MARTA' WHEN '0023195040' THEN 'BUCARAMANGA' WHEN '0016015501' THEN 'CÚCUTA' WHEN '0035215020' THEN 'YOPAL' WHEN '0035035130' THEN 'PÁRAMO DE CHINGAZA' WHEN '2401500086' THEN 'TUNJA' WHEN '0021205791' THEN 'BOGOTÁ' WHEN '0035035100' THEN 'VILLAVICENCIO' WHEN '0021235030' THEN 'GIRARDOT' WHEN '0027015330' THEN 'MEDELLÍN' WHEN '0026155110' THEN 'MANIZALES' WHEN '0026055120' THEN 'CALI' WHEN '0047015100' THEN 'PASTO, EL ENCANO' END || '|' || CASE WHEN siente - temp >= 0.5 THEN 'marca ' || replace(to_string(round(temp, 1)), '.', ',') || ' °C' || ', se sienten ' || replace(to_string(round(siente, 1)), '.', ',') || ' °C' ELSE replace(to_string(round(siente, 1)), '.', ',') || ' °C' END"}
+labels.style {"layer": "Etiquetas a la derecha", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F1A", "wrapChar": "|", "lineAlign": "left"}
+labels.placement {"layer": "Etiquetas a la derecha", "position": "right", "offset": [6, 0], "showAll": true}
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones", "where": "codigoestacion IN ('0015015050','0027015330','0026155110','0026055120','0047015100')", "output": "Etiquetas a la izquierda"}}
+layer.color {"layer": "Etiquetas a la izquierda", "color": "#00000000"}
+layer.outline {"layer": "Etiquetas a la izquierda", "color": "#00000000", "width": 0}
+labels.by {"layer": "Etiquetas a la izquierda", "text": "CASE codigoestacion WHEN '0013035501' THEN 'MONTERÍA' WHEN '0028025502' THEN 'VALLEDUPAR' WHEN '0015015050' THEN 'SANTA MARTA' WHEN '0023195040' THEN 'BUCARAMANGA' WHEN '0016015501' THEN 'CÚCUTA' WHEN '0035215020' THEN 'YOPAL' WHEN '0035035130' THEN 'PÁRAMO DE CHINGAZA' WHEN '2401500086' THEN 'TUNJA' WHEN '0021205791' THEN 'BOGOTÁ' WHEN '0035035100' THEN 'VILLAVICENCIO' WHEN '0021235030' THEN 'GIRARDOT' WHEN '0027015330' THEN 'MEDELLÍN' WHEN '0026155110' THEN 'MANIZALES' WHEN '0026055120' THEN 'CALI' WHEN '0047015100' THEN 'PASTO, EL ENCANO' END || '|' || CASE WHEN siente - temp >= 0.5 THEN 'marca ' || replace(to_string(round(temp, 1)), '.', ',') || ' °C' || ', se sienten ' || replace(to_string(round(siente, 1)), '.', ',') || ' °C' ELSE replace(to_string(round(siente, 1)), '.', ',') || ' °C' END"}
+labels.style {"layer": "Etiquetas a la izquierda", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F1A", "wrapChar": "|", "lineAlign": "right"}
+labels.placement {"layer": "Etiquetas a la izquierda", "position": "left", "offset": [6, 0], "showAll": true}
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones", "where": "codigoestacion IN ('0021205791')", "output": "Etiquetas arriba"}}
+layer.color {"layer": "Etiquetas arriba", "color": "#00000000"}
+layer.outline {"layer": "Etiquetas arriba", "color": "#00000000", "width": 0}
+labels.by {"layer": "Etiquetas arriba", "text": "CASE codigoestacion WHEN '0013035501' THEN 'MONTERÍA' WHEN '0028025502' THEN 'VALLEDUPAR' WHEN '0015015050' THEN 'SANTA MARTA' WHEN '0023195040' THEN 'BUCARAMANGA' WHEN '0016015501' THEN 'CÚCUTA' WHEN '0035215020' THEN 'YOPAL' WHEN '0035035130' THEN 'PÁRAMO DE CHINGAZA' WHEN '2401500086' THEN 'TUNJA' WHEN '0021205791' THEN 'BOGOTÁ' WHEN '0035035100' THEN 'VILLAVICENCIO' WHEN '0021235030' THEN 'GIRARDOT' WHEN '0027015330' THEN 'MEDELLÍN' WHEN '0026155110' THEN 'MANIZALES' WHEN '0026055120' THEN 'CALI' WHEN '0047015100' THEN 'PASTO, EL ENCANO' END || '|' || CASE WHEN siente - temp >= 0.5 THEN 'marca ' || replace(to_string(round(temp, 1)), '.', ',') || ' °C' || ', se sienten ' || replace(to_string(round(siente, 1)), '.', ',') || ' °C' ELSE replace(to_string(round(siente, 1)), '.', ',') || ' °C' END"}
+labels.style {"layer": "Etiquetas arriba", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F1A", "wrapChar": "|", "lineAlign": "center"}
+labels.placement {"layer": "Etiquetas arriba", "position": "above", "offset": [0, 6], "showAll": true}
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones", "where": "codigoestacion IN ('0021235030')", "output": "Etiquetas abajo"}}
+layer.color {"layer": "Etiquetas abajo", "color": "#00000000"}
+layer.outline {"layer": "Etiquetas abajo", "color": "#00000000", "width": 0}
+labels.by {"layer": "Etiquetas abajo", "text": "CASE codigoestacion WHEN '0013035501' THEN 'MONTERÍA' WHEN '0028025502' THEN 'VALLEDUPAR' WHEN '0015015050' THEN 'SANTA MARTA' WHEN '0023195040' THEN 'BUCARAMANGA' WHEN '0016015501' THEN 'CÚCUTA' WHEN '0035215020' THEN 'YOPAL' WHEN '0035035130' THEN 'PÁRAMO DE CHINGAZA' WHEN '2401500086' THEN 'TUNJA' WHEN '0021205791' THEN 'BOGOTÁ' WHEN '0035035100' THEN 'VILLAVICENCIO' WHEN '0021235030' THEN 'GIRARDOT' WHEN '0027015330' THEN 'MEDELLÍN' WHEN '0026155110' THEN 'MANIZALES' WHEN '0026055120' THEN 'CALI' WHEN '0047015100' THEN 'PASTO, EL ENCANO' END || '|' || CASE WHEN siente - temp >= 0.5 THEN 'marca ' || replace(to_string(round(temp, 1)), '.', ',') || ' °C' || ', se sienten ' || replace(to_string(round(siente, 1)), '.', ',') || ' °C' ELSE replace(to_string(round(siente, 1)), '.', ',') || ' °C' END"}
+labels.style {"layer": "Etiquetas abajo", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F1A", "wrapChar": "|", "lineAlign": "center"}
+labels.placement {"layer": "Etiquetas abajo", "position": "below", "offset": [0, 6], "showAll": true}
+# Las mismas etiquetas en inglés (punto decimal), en sus propias capas: el 03 muestra las españolas y el 04 las inglesas
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones", "where": "codigoestacion IN ('0013035501','0028025502','0023195040','0016015501','0035215020','0035035130','2401500086','0035035100')", "output": "Labels right"}}
+layer.color {"layer": "Labels right", "color": "#00000000"}
+layer.outline {"layer": "Labels right", "color": "#00000000", "width": 0}
+labels.by {"layer": "Labels right", "text": "CASE codigoestacion WHEN '0013035501' THEN 'MONTERÍA' WHEN '0028025502' THEN 'VALLEDUPAR' WHEN '0015015050' THEN 'SANTA MARTA' WHEN '0023195040' THEN 'BUCARAMANGA' WHEN '0016015501' THEN 'CÚCUTA' WHEN '0035215020' THEN 'YOPAL' WHEN '0035035130' THEN 'CHINGAZA PÁRAMO' WHEN '2401500086' THEN 'TUNJA' WHEN '0021205791' THEN 'BOGOTÁ' WHEN '0035035100' THEN 'VILLAVICENCIO' WHEN '0021235030' THEN 'GIRARDOT' WHEN '0027015330' THEN 'MEDELLÍN' WHEN '0026155110' THEN 'MANIZALES' WHEN '0026055120' THEN 'CALI' WHEN '0047015100' THEN 'PASTO, EL ENCANO' END || '|' || CASE WHEN siente - temp >= 0.5 THEN 'reads ' || to_string(round(temp, 1)) || ' °C' || ', feels like ' || to_string(round(siente, 1)) || ' °C' ELSE to_string(round(siente, 1)) || ' °C' END"}
+labels.style {"layer": "Labels right", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F1A", "wrapChar": "|", "lineAlign": "left"}
+labels.placement {"layer": "Labels right", "position": "right", "offset": [6, 0], "showAll": true}
+layer.visibility {"layer": "Labels right", "visible": false}
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones", "where": "codigoestacion IN ('0015015050','0027015330','0026155110','0026055120','0047015100')", "output": "Labels left"}}
+layer.color {"layer": "Labels left", "color": "#00000000"}
+layer.outline {"layer": "Labels left", "color": "#00000000", "width": 0}
+labels.by {"layer": "Labels left", "text": "CASE codigoestacion WHEN '0013035501' THEN 'MONTERÍA' WHEN '0028025502' THEN 'VALLEDUPAR' WHEN '0015015050' THEN 'SANTA MARTA' WHEN '0023195040' THEN 'BUCARAMANGA' WHEN '0016015501' THEN 'CÚCUTA' WHEN '0035215020' THEN 'YOPAL' WHEN '0035035130' THEN 'CHINGAZA PÁRAMO' WHEN '2401500086' THEN 'TUNJA' WHEN '0021205791' THEN 'BOGOTÁ' WHEN '0035035100' THEN 'VILLAVICENCIO' WHEN '0021235030' THEN 'GIRARDOT' WHEN '0027015330' THEN 'MEDELLÍN' WHEN '0026155110' THEN 'MANIZALES' WHEN '0026055120' THEN 'CALI' WHEN '0047015100' THEN 'PASTO, EL ENCANO' END || '|' || CASE WHEN siente - temp >= 0.5 THEN 'reads ' || to_string(round(temp, 1)) || ' °C' || ', feels like ' || to_string(round(siente, 1)) || ' °C' ELSE to_string(round(siente, 1)) || ' °C' END"}
+labels.style {"layer": "Labels left", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F1A", "wrapChar": "|", "lineAlign": "right"}
+labels.placement {"layer": "Labels left", "position": "left", "offset": [6, 0], "showAll": true}
+layer.visibility {"layer": "Labels left", "visible": false}
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones", "where": "codigoestacion IN ('0021205791')", "output": "Labels above"}}
+layer.color {"layer": "Labels above", "color": "#00000000"}
+layer.outline {"layer": "Labels above", "color": "#00000000", "width": 0}
+labels.by {"layer": "Labels above", "text": "CASE codigoestacion WHEN '0013035501' THEN 'MONTERÍA' WHEN '0028025502' THEN 'VALLEDUPAR' WHEN '0015015050' THEN 'SANTA MARTA' WHEN '0023195040' THEN 'BUCARAMANGA' WHEN '0016015501' THEN 'CÚCUTA' WHEN '0035215020' THEN 'YOPAL' WHEN '0035035130' THEN 'CHINGAZA PÁRAMO' WHEN '2401500086' THEN 'TUNJA' WHEN '0021205791' THEN 'BOGOTÁ' WHEN '0035035100' THEN 'VILLAVICENCIO' WHEN '0021235030' THEN 'GIRARDOT' WHEN '0027015330' THEN 'MEDELLÍN' WHEN '0026155110' THEN 'MANIZALES' WHEN '0026055120' THEN 'CALI' WHEN '0047015100' THEN 'PASTO, EL ENCANO' END || '|' || CASE WHEN siente - temp >= 0.5 THEN 'reads ' || to_string(round(temp, 1)) || ' °C' || ', feels like ' || to_string(round(siente, 1)) || ' °C' ELSE to_string(round(siente, 1)) || ' °C' END"}
+labels.style {"layer": "Labels above", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F1A", "wrapChar": "|", "lineAlign": "center"}
+labels.placement {"layer": "Labels above", "position": "above", "offset": [0, 6], "showAll": true}
+layer.visibility {"layer": "Labels above", "visible": false}
+gp.run {"tool": "exportFeatures", "params": {"input": "Estaciones", "where": "codigoestacion IN ('0021235030')", "output": "Labels below"}}
+layer.color {"layer": "Labels below", "color": "#00000000"}
+layer.outline {"layer": "Labels below", "color": "#00000000", "width": 0}
+labels.by {"layer": "Labels below", "text": "CASE codigoestacion WHEN '0013035501' THEN 'MONTERÍA' WHEN '0028025502' THEN 'VALLEDUPAR' WHEN '0015015050' THEN 'SANTA MARTA' WHEN '0023195040' THEN 'BUCARAMANGA' WHEN '0016015501' THEN 'CÚCUTA' WHEN '0035215020' THEN 'YOPAL' WHEN '0035035130' THEN 'CHINGAZA PÁRAMO' WHEN '2401500086' THEN 'TUNJA' WHEN '0021205791' THEN 'BOGOTÁ' WHEN '0035035100' THEN 'VILLAVICENCIO' WHEN '0021235030' THEN 'GIRARDOT' WHEN '0027015330' THEN 'MEDELLÍN' WHEN '0026155110' THEN 'MANIZALES' WHEN '0026055120' THEN 'CALI' WHEN '0047015100' THEN 'PASTO, EL ENCANO' END || '|' || CASE WHEN siente - temp >= 0.5 THEN 'reads ' || to_string(round(temp, 1)) || ' °C' || ', feels like ' || to_string(round(siente, 1)) || ' °C' ELSE to_string(round(siente, 1)) || ' °C' END"}
+labels.style {"layer": "Labels below", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F1A", "wrapChar": "|", "lineAlign": "center"}
+labels.placement {"layer": "Labels below", "position": "below", "offset": [0, 6], "showAll": true}
+layer.visibility {"layer": "Labels below", "visible": false}
+layer.visibility {"layer": "Temperatura a las 2 p. m.", "visible": false}
+layer.visibility {"layer": "Estaciones 1", "visible": false}
+layer.move {"layer": "Estaciones", "to": 99}
+layer.move {"layer": "Estaciones", "to": 0}
+layer.move {"layer": "Etiquetas a la derecha", "to": 99}
+layer.move {"layer": "Etiquetas a la derecha", "to": 0}
+layer.move {"layer": "Etiquetas a la izquierda", "to": 99}
+layer.move {"layer": "Etiquetas a la izquierda", "to": 0}
+layer.move {"layer": "Etiquetas arriba", "to": 99}
+layer.move {"layer": "Etiquetas arriba", "to": 0}
+layer.move {"layer": "Etiquetas abajo", "to": 99}
+layer.move {"layer": "Etiquetas abajo", "to": 0}
+layer.move {"layer": "Labels right", "to": 99}
+layer.move {"layer": "Labels right", "to": 0}
+layer.move {"layer": "Labels left", "to": 99}
+layer.move {"layer": "Labels left", "to": 0}
+layer.move {"layer": "Labels above", "to": 99}
+layer.move {"layer": "Labels above", "to": 0}
+layer.move {"layer": "Labels below", "to": 99}
+layer.move {"layer": "Labels below", "to": 0}
+
+# 3. Relieve 3D: teselas de elevación Terrarium (las mismas alturas), exageradas 6 veces. Solo con el mapa inclinado
+map.terrain {"tiles": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png", "encoding": "terrarium", "exaggeration": 6}
+map.projection {"type": "mercator"}
+# Más cerca: los Andes y el Caribe; la Orinoquía y la Amazonía quedan en parte fuera
+map.goToXY {"lon": -74.6, "lat": 6.6, "scale": 4500000, "bearing": 0, "pitch": 50}
