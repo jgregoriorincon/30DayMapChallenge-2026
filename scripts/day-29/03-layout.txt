@@ -1,0 +1,42 @@
+# Día 29 — Raster: Donde ves naranja, en 2019 era selva — 3 · LAYOUT
+# A4 vertical (210 × 297 mm). Correr cuando la explotación se vea en el mapa. Cada \n es una línea.
+map.activate {"name": "Oro"}
+layout.new {"name": "Dia 29", "page": "a4", "orientation": "portrait", "template": "blank"}
+layout.page {"layout": "Dia 29", "decimal": ","}
+layout.addElement {"layout": "Dia 29", "kind": "rectangle", "fill": "#0B0F0DFF", "outline": "#00000000", "width": 0, "x": 0, "y": 0, "w": 210, "h": 297}
+layout.addFrame {"layout": "Dia 29", "map": "Oro", "x": 0, "y": 36, "w": 210, "h": 232}
+layout.update {"layout": "Dia 29", "element": 2, "center": [-76.7, 5.29], "scale": 340000}
+# Mapa de ubicación
+layout.addFrame {"layout": "Dia 29", "map": "Oro", "x": 160, "y": 202, "w": 46, "h": 63}
+layout.update {"layout": "Dia 29", "element": 3, "center": [-73.2, 4.6], "scale": 34000000}
+layout.addElement {"layout": "Dia 29", "kind": "extentIndicator", "frame": 3, "of": 2, "color": "#FFFFFF", "width": 1.5}
+layout.addElement {"layout": "Dia 29", "kind": "rectangle", "fill": "#00000000", "outline": "#FFFFFF99", "width": 0.6, "x": 160, "y": 202, "w": 46, "h": 63}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "#30DAYMAPCHALLENGE · DÍA 29 · RASTER", "size": 7, "color": "#C9A23F", "x": 8, "y": 7, "w": 194, "h": 4, "letterSpacing": 2}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "Donde ves naranja, en 2019 era selva", "size": 22, "color": "#FFFFFF", "x": 8, "y": 12, "w": 194, "h": 10, "bold": true}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "Chocó, 2024: así avanza la explotación de oro a cielo abierto.", "size": 11, "color": "#DDE3DA", "x": 8, "y": 25, "w": 194, "h": 5}
+# Las cifras: totales oficiales de TODO el Chocó (43.122 / 35.105 = 1,228), no del área naranja; por eso van sin
+# los colores del mapa
+layout.addElement {"layout": "Dia 29", "kind": "rectangle", "fill": "#0B0F0DE6", "outline": "#00000000", "width": 0, "x": 6, "y": 116, "w": 58, "h": 81}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "TODO EL CHOCÓ · CIFRAS OFICIALES", "size": 6.5, "color": "#C9A23F", "x": 9, "y": 119, "w": 54, "h": 4, "letterSpacing": 0.5}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "43.122 ha", "size": 30, "color": "#FFFFFF", "x": 9, "y": 125, "w": 54, "h": 12, "bold": true}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "de explotación de oro de aluvión\nen 2024.", "size": 8, "color": "#FFFFFF", "x": 9, "y": 138, "w": 54, "h": 8}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "35.105 ha", "size": 22, "color": "#AEB6B0", "x": 9, "y": 149, "w": 54, "h": 10, "bold": true}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "había en 2019.", "size": 8, "color": "#FFFFFF", "x": 9, "y": 159, "w": 54, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "+23 %", "size": 30, "color": "#FFFFFF", "x": 9, "y": 166, "w": 54, "h": 12, "bold": true}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "en cinco años.", "size": 8, "color": "#FFFFFF", "x": 9, "y": 179, "w": 54, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "En 2025, Istmina y Nóvita estaban entre\nlos diez municipios del país con más\nexplotación ilícita.", "size": 7.5, "color": "#C9D2CC", "x": 9, "y": 185, "w": 54, "h": 11}
+layout.addElement {"layout": "Dia 29", "kind": "northArrow", "frame": 2, "fill": "#0B0F0DFF", "x": 195, "y": 40, "w": 8, "h": 12, "background": {"fill": "#E8EDE8", "radius": 1.5, "padding": 1.5}}
+layout.addElement {"layout": "Dia 29", "kind": "scaleBar", "frame": 2, "color": "#FFFFFF", "fill": "#0B0F0DFF", "x": 8, "y": 257, "w": 44, "h": 8}
+layout.addElement {"layout": "Dia 29", "kind": "rectangle", "fill": "#FF5A1FFF", "outline": "#00000000", "width": 0, "x": 8, "y": 271, "w": 5, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "Selva en 2019, explotación en 2024", "size": 7.5, "color": "#FFFFFF", "x": 15, "y": 271.3, "w": 51, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "rectangle", "fill": "#8A7A52FF", "outline": "#00000000", "width": 0, "x": 70, "y": 271, "w": 5, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "Explotación que ya había en 2019", "size": 7.5, "color": "#FFFFFF", "x": 77, "y": 271.3, "w": 48, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "rectangle", "fill": "#0F3D26FF", "outline": "#00000000", "width": 0, "x": 129, "y": 271, "w": 5, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "Selva", "size": 7.5, "color": "#FFFFFF", "x": 136, "y": 271.3, "w": 11, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "rectangle", "fill": "#2A6FB0FF", "outline": "#00000000", "width": 0, "x": 151, "y": 271, "w": 5, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "Agua", "size": 7.5, "color": "#FFFFFF", "x": 158, "y": 271.3, "w": 9, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "rectangle", "fill": "#FFFFFFFF", "outline": "#00000000", "width": 0, "x": 171, "y": 271, "w": 5, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "Cabecera", "size": 7.5, "color": "#FFFFFF", "x": 178, "y": 271.3, "w": 17, "h": 4}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "Mapa: MapBiomas Colombia, Colección 3, 2019 y 2024 a 30 m (Source Cooperative); registra «minería» sin distinguir el mineral.\nHectáreas: UNODC, informe EVOA 2019, y Minenergía, dato de 2024 (Valora Analitik, 2 oct 2026). Municipios: Minenergía, 2025.\nLímites y cabeceras: DANE, MGN 2025.", "size": 6.5, "color": "#8C9A90", "x": 8, "y": 277, "w": 194, "h": 10}
+layout.addElement {"layout": "Dia 29", "kind": "text", "text": "© José Gregorio Rincón · CC BY-SA 4.0 · #30DayMapChallenge 2026 · Día 29: Raster · Hecho con RustGIS · rustgis.app", "size": 6.5, "color": "#C9D2CC", "x": 8, "y": 288, "w": 194, "h": 4}
+# Entrega: exportar "Dia 29" como day-29-es; si avisa que faltan teselas, esperar y exportar otra vez

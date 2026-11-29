@@ -1,0 +1,19 @@
+# Día 29 — Raster: Donde ves naranja, en 2019 era selva — 1 · DATOS
+# Idea: en el Chocó, la explotación de oro a cielo abierto avanza sobre la selva: lo naranja era selva en 2019 y en
+# 2024 es explotación.
+# Correr en un proyecto nuevo (web.rustgis.app). Las capas se descargan al final: esperar a que aparezcan las 5.
+
+map.rename {"name": "Oro"}
+map.basemap {"name": "blank", "color": "#0B0F0D"}
+map.graticule {"on": false}
+map.zoomToExtent {"extent": [-77.02, 4.93, -76.38, 5.65]}
+
+# MapBiomas Colombia, Colección 3, cobertura y uso del suelo a 30 m (GeoTIFF optimizado para la nube en Source
+# Cooperative). Se lee por partes: solo lo que el mapa necesita. Clases: 3 a 6 bosques, 30 minería, 33 agua
+layer.addUrl {"url": "https://data.source.coop/tristangruppwri/mapbiomas/mapbiomas-colombia/mapbiomas_colombia_2019/mapbiomas_colombia_2019.tif", "name": "Selva 2019", "zoom": false}
+layer.addUrl {"url": "https://data.source.coop/tristangruppwri/mapbiomas/mapbiomas-colombia/mapbiomas_colombia_2024/mapbiomas_colombia_2024.tif", "name": "Explotación 2024", "zoom": false}
+layer.addUrl {"url": "https://data.source.coop/tristangruppwri/mapbiomas/mapbiomas-colombia/mapbiomas_colombia_2019/mapbiomas_colombia_2019.tif", "name": "Cobertura 2019", "zoom": false}
+# Referencia espacial: DANE, Marco Geoestadístico Nacional 2025. Departamentos (simplificados a 0,004°) y las
+# cabeceras municipales de las dos zonas (Ánimas es la cabecera de Unión Panamericana)
+layer.addUrl {"url": "https://portalgis.dane.gov.co/mparcgis/rest/services/MGN2025/Serv_CapasMGN_2025/FeatureServer/319/query?where=1%3D1&outFields=DPTO_CNMBRE&outSR=4326&maxAllowableOffset=0.004&f=geojson", "name": "Departamentos", "zoom": false}
+layer.addUrl {"url": "https://portalgis.dane.gov.co/mparcgis/rest/services/MGN2025/Serv_CapasMGN_2025/FeatureServer/305/query?where=CLAS_CCDGO%3D%271%27%20AND%20MPIO_CDPMP%20IN%20%28%2727361%27%2C%2727491%27%2C%2727787%27%2C%2727205%27%2C%2727810%27%2C%2705154%27%2C%2705250%27%2C%2705895%27%29&outFields=ZU_CNMBRE&outSR=4326&maxAllowableOffset=0.001&f=geojson", "name": "Cabeceras", "zoom": false}

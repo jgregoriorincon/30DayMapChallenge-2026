@@ -1,0 +1,45 @@
+# Día 29 — Raster: Donde ves naranja, en 2019 era selva — 2 · VISTA
+# Correr cuando las 5 capas del 01 estén en el panel de capas.
+map.activate {"name": "Oro"}
+
+# La frase se cumple por el orden de las capas, sin cálculos: arriba la cobertura de 2019 con la selva transparente,
+# en medio la explotación de 2024 y abajo la selva. El naranja solo asoma donde en 2019 había selva.
+# Rampas a mano (formato GDAL color-relief: valor de clase y color)
+ramp.add {"text": "0 15 61 38\n100 15 61 38", "format": "gdal", "name": "Selva"}
+ramp.add {"text": "0 255 90 31\n100 255 90 31", "format": "gdal", "name": "Herida nueva"}
+# Lo que no era selva: 30 minería en ocre apagado, 33 agua en azul, lo demás en un verde muy oscuro
+ramp.add {"text": "0 30 36 27\n29.49 30 36 27\n29.5 138 122 82\n30.49 138 122 82\n30.5 30 36 27\n32.49 30 36 27\n32.5 42 111 176\n33.49 42 111 176\n33.5 30 36 27\n100 30 36 27", "format": "gdal", "name": "No era selva"}
+
+raster.symbology {"layer": "Selva 2019", "type": "stretch", "ramp": "Selva"}
+raster.stretch {"layer": "Selva 2019", "type": "custom", "min": 0, "max": 100}
+raster.mask {"layer": "Selva 2019", "min": 3, "max": 6}
+raster.resampling {"layer": "Selva 2019", "type": "nearest"}
+
+raster.symbology {"layer": "Explotación 2024", "type": "stretch", "ramp": "Herida nueva"}
+raster.stretch {"layer": "Explotación 2024", "type": "custom", "min": 0, "max": 100}
+raster.mask {"layer": "Explotación 2024", "min": 30, "max": 30}
+raster.resampling {"layer": "Explotación 2024", "type": "nearest"}
+
+# Oculta las clases de bosque (3 a 6): por esos huecos se ven las dos capas de abajo
+raster.symbology {"layer": "Cobertura 2019", "type": "stretch", "ramp": "No era selva"}
+raster.stretch {"layer": "Cobertura 2019", "type": "custom", "min": 0, "max": 100}
+raster.mask {"layer": "Cobertura 2019", "min": 3, "max": 6, "inside": true}
+raster.resampling {"layer": "Cobertura 2019", "type": "nearest"}
+
+# Orden: Cobertura 2019 > Explotación 2024 > Selva 2019, venga como venga la descarga
+layer.move {"layer": ["Cobertura 2019", "Selva 2019"], "to": 0}
+layer.move {"layer": ["Cobertura 2019", "Explotación 2024"], "to": 0}
+layer.move {"layer": ["Cabeceras", "Departamentos"], "to": 0}
+
+# Referencia espacial: límites departamentales finos; cabeceras en blanco con su nombre, solo al acercar
+# (en el mapa de ubicación de los layouts no se dibujan)
+layer.noFill {"layer": "Departamentos"}
+layer.outline {"layer": "Departamentos", "color": "#FFFFFF66", "width": 0.5}
+layer.color {"layer": "Cabeceras", "color": "#FFFFFF"}
+layer.outline {"layer": "Cabeceras", "color": "#0B0F0D", "width": 0.4}
+layer.scaleRange {"layer": "Cabeceras", "min": 2000000}
+labels.by {"layer": "Cabeceras", "text": "ZU_CNMBRE"}
+labels.style {"layer": "Cabeceras", "size": 8, "bold": true, "color": "#FFFFFF", "halo": true, "haloColor": "#0B0F0D"}
+labels.placement {"layer": "Cabeceras", "position": "right", "offset": [6, 0], "showAll": true}
+
+map.zoomToExtent {"extent": [-77.02, 4.93, -76.38, 5.65]}
